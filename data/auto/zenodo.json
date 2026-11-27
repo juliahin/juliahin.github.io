@@ -1,6 +1,22 @@
 {
   "records": [
     {
+      "id": "24583467",
+      "title": "Die Evolution der Mittelhochdeutschen Begriffsdatenbank: TEI-basierte Forschungs- und Explorationsplattform",
+      "date": "2026-09-28",
+      "type": "poster",
+      "subtype": null,
+      "doi": "10.5281/zenodo.24583467",
+      "concept_doi": "10.5281/zenodo.24583466",
+      "creators": [
+        "Zeppezauer-Wachauer, Katharina",
+        "van Beek, Alan",
+        "Hintersteiner, Julia"
+      ],
+      "url": "https://zenodo.org/records/24583467",
+      "description": "Poster der Digital History Tagung 2026 \"Doing Cultural Heritage\", Universität Salzburg, 28. September bis 1. Oktober 2026. Das Poster stellt die technische Entwicklung der Mittelhochdeutschen Begriffsdatenbank (MHDBDB) in drei Stufen vor: MHDBDB Old (relationale Datenoberfläche), MHDBDB Graph (Semantic-Web-Implementierung) und MHDBDB Next (TEI-basierte Forschungs- und Explorationsplattform mit 667"
+    },
+    {
       "id": "21277766",
       "title": "LLMs in the Service of Medieval Text Integration: WB meets MHDBDB",
       "date": "2026-07-09",
@@ -13,6 +29,22 @@
       ],
       "url": "https://zenodo.org/records/21277766",
       "description": ""
+    },
+    {
+      "id": "24583750",
+      "title": "MHDBDB Next: Forschen ohne Datenbankserver",
+      "date": "2026-07-09",
+      "type": "publication",
+      "subtype": "other",
+      "doi": "10.58079/16jkg",
+      "concept_doi": "",
+      "creators": [
+        "Zeppezauer-Wachauer, Katharina",
+        "van Beek, Alan",
+        "Hintersteiner, Julia"
+      ],
+      "url": "https://zenodo.org/records/24583750",
+      "description": "Bibliographischer Eintrag aus der MHDBDB-Sekund&auml;rliteratur (Zotero-Sammlung).\nKatharina Zeppezauer-Wachauer, Alan van Beek, Julia Hintersteiner (9. Juli 2026). MHDBDB Next: Forschen ohne Datenbankserver. Digital Humanities an der Universit&auml;t Salzburg. Abgerufen am 27. November 2026 von https://doi.org/10.58079/16jkg"
     },
     {
       "id": "19335166",
@@ -90,6 +122,23 @@
       ],
       "url": "https://zenodo.org/records/18696403",
       "description": "This paper explores an AI-assisted approach to iconographic analysis of medieval manuscript illuminations. Adapting a workflow originally developed for early modern woodcuts - combining Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) - we apply it to automatically generate Iconclass metadata for the 14th-century Wenzelsbibel. Our study makes two main contributions: assessing"
+    },
+    {
+      "id": "24583829",
+      "title": "Lessons Learned eines der ältesten DH-Projekte der Welt: Paradigmenwechsel von RDF-Strukturen zu AI-gestützter Erschließung in der MHDBDB",
+      "date": "2026-02-20",
+      "type": "publication",
+      "subtype": "section",
+      "doi": "10.5281/zenodo.24583829",
+      "concept_doi": "10.5281/zenodo.24583828",
+      "creators": [
+        "Zeppezauer-Wachauer, Katharina",
+        "Hintersteiner, Julia",
+        "van Beek, Alan",
+        "Steiner, Christian"
+      ],
+      "url": "https://zenodo.org/records/24583829",
+      "description": "Bibliographischer Eintrag aus der MHDBDB-Sekund&auml;rliteratur (Zotero-Sammlung).\nKatharina Zeppezauer-Wachauer, Julia Hintersteiner, Alan van Beek, Christian Steiner (20. Februar 2026). Lessons Learned eines der &auml;ltesten DH-Projekte der Welt: Paradigmenwechsel von RDF-Strukturen zu AI-gest&uuml;tzter Erschlie&szlig;ung in der MHDBDB. In Silke Schwandt, Gabriel Viehhauser, Tara Andrews, Thom"
     },
     {
       "id": "19454449",
@@ -210,5 +259,5 @@
       "description": "Bibliographischer Eintrag aus der MHDBDB-Sekundärliteratur (Zotero-Sammlung). Exportiert am 2024."
     }
   ],
-  "fetched_at": "2026-11-07T11:47:23+00:00"
+  "fetched_at": "2026-11-27T15:13:12+00:00"
 }
