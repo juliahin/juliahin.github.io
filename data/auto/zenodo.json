@@ -17,6 +17,20 @@
       "description": "Poster der Digital History Tagung 2026 \"Doing Cultural Heritage\", Universität Salzburg, 28. September bis 1. Oktober 2026. Das Poster stellt die technische Entwicklung der Mittelhochdeutschen Begriffsdatenbank (MHDBDB) in drei Stufen vor: MHDBDB Old (relationale Datenoberfläche), MHDBDB Graph (Semantic-Web-Implementierung) und MHDBDB Next (TEI-basierte Forschungs- und Explorationsplattform mit 667"
     },
     {
+      "id": "24583746",
+      "title": "WB-DEA meets MHDBDB: Die Wenzelsbibel als Pilotmodell für interoperable Editionen",
+      "date": "2026-09-24",
+      "type": "publication",
+      "subtype": "other",
+      "doi": "10.58079/16u1d",
+      "concept_doi": "",
+      "creators": [
+        "Hintersteiner, Julia"
+      ],
+      "url": "https://zenodo.org/records/24583746",
+      "description": "Bibliographischer Eintrag aus der MHDBDB-Sekund&auml;rliteratur (Zotero-Sammlung).\nJulia Hintersteiner (24. September 2026). WB-DEA meets MHDBDB: Die Wenzelsbibel als Pilotmodell f&uuml;r interoperable Editionen. Mittelalter. Abgerufen am 27. November 2026 von https://doi.org/10.58079/16u1d"
+    },
+    {
       "id": "21277766",
       "title": "LLMs in the Service of Medieval Text Integration: WB meets MHDBDB",
       "date": "2026-07-09",
@@ -170,6 +184,21 @@
       "description": ""
     },
     {
+      "id": "24583757",
+      "title": "\"Poc, the Black Knight\" – Wie voreingenommen sind LLMs bei mittelalterlicher Literatur?",
+      "date": "2025-11-06",
+      "type": "publication",
+      "subtype": "other",
+      "doi": "10.58079/153my",
+      "concept_doi": "",
+      "creators": [
+        "van Beek, Alan",
+        "Hintersteiner, Julia"
+      ],
+      "url": "https://zenodo.org/records/24583757",
+      "description": "Bibliographischer Eintrag aus der MHDBDB-Sekund&auml;rliteratur (Zotero-Sammlung).\nAlan van Beek, Julia Hintersteiner (6. November 2025). \"Poc, the Black Knight\" &ndash; Wie voreingenommen sind LLMs bei mittelalterlicher Literatur? Digital Humanities an der Universit&auml;t Salzburg. Abgerufen am 27. November 2026 von https://doi.org/10.58079/153my"
+    },
+    {
       "id": "17178192",
       "title": "Bias Detection in der historischen Textanalyse: Prompting, Perspektiven und semantische Präzision in der AI-Readiness der MHDBDB.",
       "date": "2025-09-22",
@@ -259,5 +288,5 @@
       "description": "Bibliographischer Eintrag aus der MHDBDB-Sekundärliteratur (Zotero-Sammlung). Exportiert am 2024."
     }
   ],
-  "fetched_at": "2026-11-27T15:13:12+00:00"
+  "fetched_at": "2026-11-28T14:18:00+00:00"
 }
