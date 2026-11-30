@@ -1,6 +1,6 @@
 # Exact pins; Dependabot opens a pull request when a newer version exists.
 jinja2==3.1.6
-pyyaml==6.0.3
+pyyaml==6.0.4
 requests==2.34.2
 feedparser==6.0.14
 markdown==3.10.3
